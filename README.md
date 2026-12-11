@@ -38,7 +38,7 @@ period,trips of 1 minute or less or more than 180 minutes,and trips with a dista
 
 ### Tasks 4-5 (Lazhari Loubna)
 
-(to be completed)
+(completed)
 
 ### Tasks 6-7 (Maache Kenza)
 
